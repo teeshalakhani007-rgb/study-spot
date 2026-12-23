@@ -97,9 +97,18 @@ export default function CafeOpeningPage({
       {!bookOpen && (
         <div className="pointer-events-none relative z-20 flex flex-col items-center justify-start pt-14 sm:pt-16 md:pt-20 px-4 text-center">
           <div className="pointer-events-auto max-w-xl mx-auto rounded-2xl bg-[#100B08]/64 backdrop-blur-md border border-[#FFE4A0]/28 px-5 py-5 sm:px-9 sm:py-7 shadow-2xl">
-            <p className="font-display text-lg sm:text-xl font-semibold text-[#FFE4A0] tracking-tight">
-              SpotToStudy
-            </p>
+            <div className="inline-flex items-center justify-center gap-2.5">
+              <span className="w-9 h-9 rounded-xl bg-white overflow-hidden shadow-sm ring-1 ring-[#FFE4A0]/40 flex items-center justify-center shrink-0">
+                <img
+                  src="/assets/aistudio/Study_Cafe__Finder_Logo_04e2d810.png"
+                  alt="SpotToStudy logo"
+                  className="w-full h-full object-cover object-center scale-[1.12]"
+                />
+              </span>
+              <p className="font-display text-lg sm:text-xl font-semibold text-[#FFE4A0] tracking-tight">
+                SpotToStudy
+              </p>
+            </div>
             <h1 className="mt-2 font-display text-[clamp(1.9rem,4.2vw,3.15rem)] font-semibold text-[#FCFCFC] leading-[1.12] tracking-tight">
               Find your next study spot
             </h1>

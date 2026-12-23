@@ -31,13 +31,20 @@ export default function Navbar({
   return (
     <header className="sticky top-0 z-40 bg-[#14213D]/65 backdrop-blur-md text-[#FCFCFC] border-b border-[#FCFCFC]/15">
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
-        {/* Zone 1: Single-line Brand wordmark */}
+        {/* Zone 1: Brand logo + Single-line wordmark */}
         <button
           type="button"
           onClick={() => handleNavClick('home')}
-          className="font-display text-xl font-semibold tracking-tight text-[#FCFCFC] hover:text-[#B8F2E6] transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8F2E6]"
+          className="inline-flex items-center gap-2.5 font-display text-xl font-semibold tracking-tight text-[#FCFCFC] hover:text-[#B8F2E6] transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B8F2E6]"
         >
-          SpotToStudy
+          <span className="w-10 h-10 rounded-xl bg-white overflow-hidden shadow-sm ring-1 ring-[#FCFCFC]/30 flex items-center justify-center shrink-0">
+            <img
+              src="/assets/aistudio/Study_Cafe__Finder_Logo_04e2d810.png"
+              alt="SpotToStudy logo"
+              className="w-full h-full object-cover object-center scale-[1.12]"
+            />
+          </span>
+          <span>SpotToStudy</span>
         </button>
 
         {/* Zone 2: 4 clean single-line text links */}

@@ -10,9 +10,18 @@ export default function Footer({ onNavigate }: FooterProps) {
       <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="flex flex-col items-center gap-6">
           <div className="max-w-xl mx-auto space-y-2.5">
-            <p className="font-display text-xl font-semibold text-[#FCFCFC]">
-              SpotToStudy
-            </p>
+            <div className="inline-flex items-center justify-center gap-2.5">
+              <span className="w-9 h-9 rounded-xl bg-white overflow-hidden shadow-sm ring-1 ring-[#FCFCFC]/25 flex items-center justify-center shrink-0">
+                <img
+                  src="/assets/aistudio/Study_Cafe__Finder_Logo_04e2d810.png"
+                  alt="SpotToStudy logo"
+                  className="w-full h-full object-cover object-center scale-[1.12]"
+                />
+              </span>
+              <p className="font-display text-xl font-semibold text-[#FCFCFC]">
+                SpotToStudy
+              </p>
+            </div>
             <p className="text-base text-[#FCFCFC]/85 leading-relaxed">
               Web-verified cafés and public libraries from Malad to Churchgate
               on Mumbai&apos;s Western line — built for students and freelancers
