@@ -1,0 +1,6 @@
+{
+  "name": "SpotToStudy",
+  "description": "Find libraries and cafés to sit and study from Malad to Churchgate along Mumbai's Western line.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
